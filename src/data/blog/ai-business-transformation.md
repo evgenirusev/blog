@@ -1,7 +1,7 @@
 ---
 author: Evgeni Rusev
 pubDatetime: 2026-12-02T07:30:00Z
-title: "AI Business Transformation: Five Real Projects of AI in Production"
+title: "AI Business Transformation: Real Project Examples of AI in Production"
 slug: ai-business-transformation
 featured: false
 draft: false
