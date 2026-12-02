@@ -1,0 +1,43 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../scripts/images/theme.css"><script src="https://cdn.jsdelivr.net/npm/lucide@0.460.0/dist/umd/lucide.min.js"></script><script src="../../scripts/images/connect.js"></script><style>
+.s{position:absolute;top:176px;width:196px;height:150px;display:flex;flex-direction:column;gap:8px;padding:18px 18px}
+.s .label{font-size:20px}
+.s .note{font-size:16px;line-height:1.28}
+.hd{display:flex;align-items:center;gap:10px}
+.hd .icon{width:30px;height:30px}
+.big{position:absolute;display:flex;align-items:center;gap:20px;padding:22px 28px}
+.big .name{font-size:30px;font-weight:900;color:var(--title)}
+.big .note{font-size:18px}
+.side{position:absolute;display:flex;flex-direction:column;gap:8px;padding:20px 22px}
+.chips{margin-left:auto;display:flex;gap:10px}.chips span{background:#fff;border-radius:999px;padding:8px 16px;font-size:16px;font-weight:800;color:var(--accent-deep);white-space:nowrap}
+.tag{font-size:15px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);position:absolute}
+</style></head><body data-size="1200x752"><div class="frame">
+<div class="title">Microsoft IQ: one context layer, <span class="accent">agents on top.</span></div>
+<div class="subtitle">The company brain, as Microsoft presented it at Ignite 2026.</div>
+
+<div class="card s" id="w" style="left:64px"><div class="hd"><span class="icon info"><i data-lucide="messages-square"></i></span><span class="label">Work IQ</span></div><div class="note">Teams chats, email, documents, spreadsheets</div></div>
+<div class="card s" id="f" style="left:283px"><div class="hd"><span class="icon info"><i data-lucide="bar-chart-3"></i></span><span class="label">Fabric IQ</span></div><div class="note">The business metrics you've already defined</div></div>
+<div class="card s" id="fo" style="left:502px"><div class="hd"><span class="icon info"><i data-lucide="book-open"></i></span><span class="label">Foundry IQ</span></div><div class="note">Knowledge bases: technical manuals, case studies</div></div>
+<div class="card s" id="web" style="left:721px"><div class="hd"><span class="icon info"><i data-lucide="globe"></i></span><span class="label">Web IQ</span></div><div class="note">Internet content, regulatory guidelines</div></div>
+<div class="card s" id="c" style="left:940px"><div class="hd"><span class="icon info"><i data-lucide="plug"></i></span><span class="label">Connectors</span></div><div class="note">350+, for third-party context: AWS, Snowflake…</div></div>
+
+<div class="card big tint-accent" id="iq" style="left:64px;top:400px;width:1072px;height:104px">
+  <span class="icon accent" style="width:44px;height:44px"><i data-lucide="network"></i></span>
+  <div class="col"><span class="name">Microsoft IQ</span><span class="note" style="color:var(--plum);font-weight:700;white-space:nowrap">"Your enterprise context management system"</span></div>
+  <div class="chips"><span>Permissions intact</span><span>Your IQ stays yours</span></div>
+</div>
+
+<div class="card big" id="ag" style="left:64px;top:580px;width:600px;height:116px">
+  <span class="icon info" style="width:40px;height:40px"><i data-lucide="bot-message-square"></i></span>
+  <div class="col"><span class="name" style="font-size:26px">Copilot and agents</span><span class="note">Durable business plug-ins, grounded in your context</span></div>
+</div>
+<div class="card side tint-info" id="a365" style="left:756px;top:580px;width:380px;height:116px">
+  <div class="hd"><span class="icon info"><i data-lucide="shield-check"></i></span><span class="label">Agent 365</span></div>
+  <div class="note" style="color:var(--info-deep)">The control plane for agents: governance, identity, security</div>
+</div>
+</div>
+<script>LINKS=[
+{from:"w",to:"iq",path:"down",toAt:0.09},{from:"f",to:"iq",path:"down",toAt:0.295},{from:"fo",to:"iq",path:"down",toAt:0.5},{from:"web",to:"iq",path:"down",toAt:0.705},{from:"c",to:"iq",path:"down",toAt:0.91},
+{from:"iq",to:"ag",path:"down",fromAt:0.28,color:"var(--accent)"},
+{from:"ag",to:"a365",path:"rl",dashed:true,arrow:false,color:"var(--info)",label:"governs"}
+];</script>
+</body></html>

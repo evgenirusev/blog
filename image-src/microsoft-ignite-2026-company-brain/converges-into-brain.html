@@ -1,0 +1,50 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../scripts/images/theme.css"><script src="https://cdn.jsdelivr.net/npm/lucide@0.460.0/dist/umd/lucide.min.js"></script><script src="../../scripts/images/connect.js"></script><style>
+.t{position:absolute;left:64px;width:262px;height:60px;white-space:nowrap;display:flex;align-items:center;gap:12px;padding:12px 16px}
+.t .icon{width:28px;height:28px}
+.t span.l{font-size:18px;font-weight:800;color:var(--title)}
+.colhd{position:absolute;font-size:16px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.brain{position:absolute;left:402px;top:212px;width:380px;height:410px;padding:22px 24px;display:flex;flex-direction:column;gap:12px}
+.brain .name{font-size:28px;white-space:nowrap;font-weight:900;color:var(--title)}
+.cap{display:flex;gap:12px;align-items:flex-start;background:#fff;border-radius:12px;padding:12px 14px}
+.cap .icon{width:28px;height:28px}
+.cap .l{font-size:18px;font-weight:800;color:var(--title);line-height:1.2}
+.cap .n{font-size:16px;color:var(--muted)}
+.edge{position:absolute;left:846px;top:212px;width:290px;height:410px;border:2.5px dashed var(--info);border-radius:24px;padding:22px 22px;display:flex;flex-direction:column;gap:12px;background:rgba(255,255,255,.55)}
+.edge .name{font-size:24px;font-weight:900;color:var(--title);line-height:1.1}
+.req{display:flex;gap:10px;align-items:center;font-size:17px;font-weight:700;color:var(--ink)}
+.req .icon{width:24px;height:24px}
+</style></head><body data-size="1200x680"><div class="frame">
+<div class="title">Basic operations converge. <span class="accent">Custom ones don't.</span></div>
+<div class="subtitle">Where I draw the line between the company brain and a custom build.</div>
+
+<div class="colhd" style="left:64px;top:174px">Every company runs these</div>
+<div class="card t" id="t1" style="top:212px"><span class="icon info"><i data-lucide="file-search"></i></span><span class="l">Latest version of a doc</span></div>
+<div class="card t" id="t2" style="top:282px"><span class="icon info"><i data-lucide="message-circle-question"></i></span><span class="l">Common internal Q&amp;A</span></div>
+<div class="card t" id="t3" style="top:352px"><span class="icon info"><i data-lucide="list-checks"></i></span><span class="l">Trackers</span></div>
+<div class="card t" id="t4" style="top:422px"><span class="icon info"><i data-lucide="file-bar-chart"></i></span><span class="l">Recurring reports</span></div>
+<div class="card t" id="t5" style="top:492px"><span class="icon info"><i data-lucide="layout-dashboard"></i></span><span class="l">Dashboards</span></div>
+<div class="card t" id="t6" style="top:562px"><span class="icon info"><i data-lucide="send"></i></span><span class="l">Status updates</span></div>
+
+<div class="colhd" style="left:402px;top:174px">Consolidates into</div>
+<div class="card brain tint-accent" id="b">
+  <div class="row gap-16"><span class="icon accent" style="width:40px;height:40px"><i data-lucide="network"></i></span><span class="name">The company brain</span></div>
+  <div class="cap"><span class="icon accent"><i data-lucide="workflow"></i></span><div class="col"><span class="l">Agentic workflows</span><span class="n">Deterministic and non-deterministic</span></div></div>
+  <div class="cap"><span class="icon accent"><i data-lucide="bar-chart-3"></i></span><div class="col"><span class="l">Reading and visualising data</span><span class="n">From one governed place</span></div></div>
+  <div class="cap"><span class="icon accent"><i data-lucide="git-branch"></i></span><div class="col"><span class="l">Making decisions</span><span class="n">Grounded in company knowledge</span></div></div>
+  <div class="cap"><span class="icon accent"><i data-lucide="refresh-cw"></i></span><div class="col"><span class="l">Learning once, for everyone</span><span class="n">Fix a mistake once, it stays fixed</span></div></div>
+</div>
+
+<div class="colhd" style="left:846px;top:174px">Still a custom build</div>
+<div class="edge" id="e">
+  <div class="row gap-16"><span class="icon info"><i data-lucide="users"></i></span><span class="name">Multi-role claims app</span></div>
+  <div class="req"><span class="icon info"><i data-lucide="route"></i></span>Complex multi-user workflows</div>
+  <div class="req"><span class="icon info"><i data-lucide="lock"></i></span>Data segregation by role</div>
+  <div class="req"><span class="icon info"><i data-lucide="stamp"></i></span>Approvals, sign-off limits</div>
+  <div class="req"><span class="icon info"><i data-lucide="scroll-text"></i></span>Full audit trail</div>
+  <div class="req"><span class="icon info"><i data-lucide="plug"></i></span>Core claims system</div>
+  <div class="req"><span class="icon info"><i data-lucide="alarm-clock"></i></span>SLA and escalation rules</div>
+  <div style="margin-top:auto;font-size:17px;font-weight:800;color:var(--accent)">Specific to your business</div>
+</div>
+</div>
+<script>LINKS=["t1","t2","t3","t4","t5","t6"].map(id=>({from:id,to:"b",path:"rl",color:"var(--accent)"}));</script>
+</body></html>
