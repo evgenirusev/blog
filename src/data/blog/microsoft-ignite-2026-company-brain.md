@@ -15,7 +15,7 @@ ogImage: "../../assets/images/posts/microsoft-ignite-2026-company-brain.png"
 description: "Microsoft is making a big play for the company brain. My read from delivery: what consolidates into it, what still needs a custom build, and what stays hard: change and ontology."
 ---
 
-![Microsoft Ignite 2026: my read on the company brain — everyday business apps merging into one shared company brain, with a custom build standing apart](../../assets/images/posts/microsoft-ignite-2026-company-brain.png)
+![Microsoft Ignite 2026: my read on the company brain — title card with magenta, violet and coral light ribbons converging over a dark grid](../../assets/images/posts/microsoft-ignite-2026-company-brain.png)
 
 The main story of the [Microsoft Ignite 2026 opening keynote](https://www.youtube.com/watch?v=ZR4v1c4CClc) is that Microsoft is making a big play for the **company brain**.
 
