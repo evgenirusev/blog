@@ -11,6 +11,7 @@ import Breadcrumb from "@/components/Breadcrumb.astro";
 import ContactCta from "@/components/ContactCta.astro";
 import BackToTopButton from "@/components/BackToTopButton.astro";
 import FloatingToc from "@/components/FloatingToc.astro";
+import ImageZoom from "@/components/ImageZoom.astro";
 import { getPath } from "@/utils/getPath";
 import { slugifyStr } from "@/utils/slugify";
 import IconChevronLeft from "@/assets/icons/IconChevronLeft.svg";
@@ -121,6 +122,8 @@ const nextPost =
     </article>
 
     {floatingToc && <FloatingToc />}
+
+    <ImageZoom />
 
     <ContactCta />
 

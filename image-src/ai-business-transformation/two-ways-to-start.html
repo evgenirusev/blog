@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../scripts/images/theme.css"><script src="https://cdn.jsdelivr.net/npm/lucide@0.460.0/dist/umd/lucide.min.js"></script><script src="../../scripts/images/connect.js"></script><style>
+.q{position:absolute;padding:10px 20px;border-radius:999px;border:2px dashed var(--accent);background:#fff;font-size:18px;font-weight:800;color:var(--plum);text-align:center}
+.c{position:absolute;display:flex;flex-direction:column;gap:10px;padding:24px 26px}
+.top{display:flex;align-items:center;gap:12px}
+.name{font-size:26px;font-weight:900;color:var(--title)}
+.dur{font-size:16px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.bar{display:flex;height:54px;border-radius:12px;overflow:hidden;margin-top:6px}
+.bar div{display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800;color:#fff;white-space:nowrap;padding:0 8px}
+</style></head><body data-size="1200x560"><div class="frame">
+<div class="title">Two ways to start, <span class="accent">one way to production.</span></div>
+<div class="subtitle">It depends on what you already know.</div>
+
+<div class="q" id="q1" style="left:64px;top:178px;width:400px">Don't know where AI would pay off?</div>
+<div class="q" id="q2" style="left:640px;top:178px;width:496px">Already know the use case?</div>
+
+<div class="card c" id="vd" style="left:64px;top:262px;width:400px;height:246px">
+  <div class="top"><span class="icon info"><i data-lucide="compass"></i></span><span class="name">Value Discovery</span></div>
+  <div class="dur">About 4 weeks</div>
+  <div class="note">Find, de-risk and prioritise the opportunities across the business: efficiency, growth and better decisions.</div>
+  <div class="label" style="color:var(--info)">Ends in a roadmap</div>
+</div>
+
+<div class="card c tint-accent" id="l6" style="left:640px;top:262px;width:496px;height:246px">
+  <div class="top"><span class="icon accent"><i data-lucide="rocket"></i></span><span class="name">Live in Six Weeks</span></div>
+  <div class="dur">About 6 weeks per use case</div>
+  <div class="bar"><div style="flex:none;width:33.3%;background:var(--title)">Blueprint · 2 wk</div><div style="flex:none;width:66.7%;background:var(--accent)">Production rollout · 4 wk</div></div>
+  <div class="note">Prototype on real data, adoption plan and architecture first; then the use case goes live on your systems.</div>
+</div>
+<div class="note" style="position:absolute;left:476px;top:340px;width:152px;text-align:center;font-weight:800;color:var(--info)">each use case</div>
+</div>
+<script>LINKS=[{from:"q1",to:"vd",path:"down",color:"var(--accent)"},{from:"q2",to:"l6",path:"down",color:"var(--accent)"},{from:"vd",to:"l6",path:"rl",color:"var(--info)"}];</script>
+</body></html>

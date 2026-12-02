@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../scripts/images/theme.css"><script src="https://cdn.jsdelivr.net/npm/lucide@0.460.0/dist/umd/lucide.min.js"></script><script src="../../scripts/images/connect.js"></script><style>
+.hcol{position:absolute;top:176px}
+.hd{font-size:15px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.hl{font-size:26px;font-weight:900;color:var(--title)}
+.box{position:absolute;border-radius:24px;z-index:-1}
+.ai{position:absolute;width:130px;height:96px;border-radius:20px;display:grid;place-items:center;font-size:30px;font-weight:900}
+.ai.pilot{background:#fff;border:2.5px solid var(--info);color:var(--info)}
+.ai.prod{background:linear-gradient(135deg,var(--title),var(--accent));color:#fff;box-shadow:var(--shadow)}
+.tag{position:absolute;width:270px;height:62px;display:flex;align-items:center;gap:12px;padding:0 18px}
+.tag .label{font-size:19px}
+.muted .label{color:var(--muted);font-weight:700}
+</style></head><body data-size="1200x560"><div class="box" style="left:64px;top:266px;width:500px;height:240px;border:2px dashed var(--gray);background:#fff"></div><div class="box zone" style="left:636px;top:266px;width:500px;height:240px;background:var(--accent-tint)"></div><div class="frame">
+<div class="title">Same AI, <span class="accent">connected to the business.</span></div>
+<div class="subtitle">AI in production is AI your business depends on.</div>
+
+<div class="hcol" style="left:64px"><div class="hd">Demo / pilot</div><div class="hl">On its own</div></div>
+<div class="ai pilot" id="pa" style="left:96px;top:338px">AI</div>
+<div class="card tag muted" id="p1" style="left:270px;top:290px"><span class="icon"><i data-lucide="flask-conical"></i></span><span class="label">Sample data</span></div>
+<div class="card tag muted" id="p2" style="left:270px;top:356px"><span class="icon"><i data-lucide="test-tube"></i></span><span class="label">A test environment</span></div>
+<div class="card tag muted" id="p3" style="left:270px;top:422px"><span class="icon"><i data-lucide="user"></i></span><span class="label">A few users</span></div>
+
+<div class="hcol" style="left:636px"><div class="hd" style="color:var(--accent)">In production</div><div class="hl">Connected to the business</div></div>
+<div class="ai prod" id="ra" style="left:660px;top:339px">AI</div>
+<svg style="position:absolute;left:0;top:0;width:1200px;height:560px;overflow:visible;pointer-events:none" viewBox="0 0 1200 560"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d6336c" style="fill:var(--accent)"/></marker></defs><g fill="none" stroke="#d6336c" style="stroke:var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M790,387 H814"/><path d="M814,321 V453"/><path d="M814,321 H838" marker-end="url(#ah)"/><path d="M814,387 H838" marker-end="url(#ah)"/><path d="M814,453 H838" marker-end="url(#ah)"/></g></svg>
+<div class="card tag" id="r1" style="left:842px;top:290px"><span class="icon accent"><i data-lucide="database"></i></span><span class="label">Your real data</span></div>
+<div class="card tag" id="r2" style="left:842px;top:356px"><span class="icon accent"><i data-lucide="server"></i></span><span class="label">Your real systems</span></div>
+<div class="card tag" id="r3" style="left:842px;top:422px"><span class="icon accent"><i data-lucide="users"></i></span><span class="label">Your real people</span></div>
+</div>
+</body></html>

@@ -1,0 +1,67 @@
+---
+// Click-to-expand for images inside a post (#article). No dependencies: a native <dialog>
+// gives Esc-to-close and focus handling; images get role="button" + Enter/Space to open.
+---
+
+<dialog id="image-zoom" class="image-zoom" aria-label="Expanded image">
+  <button type="button" class="image-zoom-close" aria-label="Close">×</button>
+  <img alt="" />
+</dialog>
+
+<style is:global>
+  #article img.zoomable { cursor: zoom-in; }
+  #article img.zoomable:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+  .image-zoom {
+    max-width: 100vw; max-height: 100vh; width: 100vw; height: 100vh;
+    margin: 0; padding: 2.5rem 1rem; border: 0; background: transparent;
+    display: none; align-items: center; justify-content: center; cursor: zoom-out;
+  }
+  .image-zoom[open] { display: flex; }
+  .image-zoom::backdrop { background: rgb(20 10 30 / 0.88); }
+  .image-zoom img {
+    max-width: min(100%, 2400px); max-height: 100%; object-fit: contain;
+    border-radius: 8px; background: #fff; box-shadow: 0 12px 40px rgb(0 0 0 / 0.4);
+  }
+  .image-zoom-close {
+    position: fixed; top: 0.75rem; right: 1rem; width: 2.5rem; height: 2.5rem;
+    border-radius: 999px; background: rgb(255 255 255 / 0.15); color: #fff;
+    font-size: 1.75rem; line-height: 1; cursor: pointer;
+  }
+  .image-zoom-close:focus-visible { outline: 3px solid #fff; }
+</style>
+
+<script>
+  function wireImageZoom() {
+    const dialog = document.getElementById("image-zoom") as HTMLDialogElement | null;
+    const article = document.getElementById("article");
+    if (!dialog || !article) return;
+    const big = dialog.querySelector("img") as HTMLImageElement;
+    let opener: HTMLElement | null = null;
+
+    const open = (img: HTMLImageElement) => {
+      opener = img;
+      big.src = img.currentSrc || img.src;
+      big.alt = img.alt;
+      dialog.showModal();
+    };
+    const close = () => dialog.close();
+
+    article.querySelectorAll<HTMLImageElement>("img").forEach(img => {
+      if (img.closest("a") || img.dataset.zoom === "off" || img.classList.contains("zoomable")) return;
+      img.classList.add("zoomable");
+      img.tabIndex = 0;
+      img.setAttribute("role", "button");
+      img.setAttribute("aria-label", `Expand image: ${img.alt}`);
+      img.addEventListener("click", () => open(img));
+      img.addEventListener("keydown", e => {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(img); }
+      });
+    });
+
+    if (dialog.dataset.wired) return;
+    dialog.dataset.wired = "1";
+    dialog.addEventListener("click", close);
+    dialog.addEventListener("close", () => opener?.focus());
+  }
+  document.addEventListener("astro:page-load", wireImageZoom);
+</script>
