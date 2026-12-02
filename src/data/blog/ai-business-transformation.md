@@ -95,9 +95,9 @@ Others already know what they want to build. For them, and for every use case th
 
 We don't want to spend months before anyone sees a result, so the Build Blueprint front-loads everything that usually derails a rollout: a working prototype on your real data, co-designed with the people who'll use it; the change and adoption plan; the architecture, a risk register, the specifications and the infrastructure; and a production-readiness scorecard with an estimate. Once those are de-risked, the rollout is the straightforward part: the use case goes live on your systems and is measured against the result agreed at the start.
 
-## Five Projects in Production
+## Example Projects in Production
 
-Each of these is live in production today. The screenshots and demo videos come from a showcase app we built to walk through them, with synthetic data in place of the clients' real data.
+Here are five projects from our own work at Tecknoworks: systems we built with our clients (and one for ourselves) that are running in production today. The screenshots and demo videos come from a showcase app we built to walk through them, with synthetic data in place of the clients' real data.
 
 ### Finance AP/AR: from keying invoices to approving them
 

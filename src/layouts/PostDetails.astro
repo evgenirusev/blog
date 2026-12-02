@@ -125,6 +125,16 @@ const nextPost =
 
     <ImageZoom />
 
+    <script>
+      // ClientRouter swaps the page in without running media resource selection, so videos
+      // arrive with no source ("no supported sources") until a full reload. Re-run it.
+      document.addEventListener("astro:page-load", () => {
+        document.querySelectorAll<HTMLVideoElement>("article video").forEach(v => {
+          if (!v.currentSrc) v.load();
+        });
+      });
+    </script>
+
     <ContactCta />
 
     <hr class="my-8 border-dashed" />
