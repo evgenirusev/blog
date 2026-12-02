@@ -1,7 +1,7 @@
 ---
 author: Evgeni Rusev
 pubDatetime: 2026-11-28T07:30:00Z
-title: "Microsoft Ignite 2026: My Read on the Company Brain"
+title: "Microsoft Ignite 2026: My Takeaways"
 slug: microsoft-ignite-2026-company-brain
 featured: false
 draft: false
@@ -12,16 +12,16 @@ tags:
   - ontology
   - ai-transformation
 ogImage: "../../assets/images/posts/microsoft-ignite-2026-company-brain.png"
-description: "Microsoft is making a big play for the company brain. My read from delivery: what consolidates into it, what still needs a custom build, and what stays hard: change and ontology."
+description: "My takeaways from the Microsoft Ignite 2026 keynote and Microsoft IQ, one place for everything a company knows: what consolidates into it, what still needs a custom build, and what stays hard."
 ---
 
-![Microsoft Ignite 2026: my read on the company brain — title card with magenta, violet and coral light ribbons converging over a dark grid](../../assets/images/posts/microsoft-ignite-2026-company-brain.png)
+![Microsoft Ignite 2026: My Takeaways — magenta, violet and coral light ribbons merging into one point over a dark navy grid](../../assets/images/posts/microsoft-ignite-2026-company-brain.png)
 
-The main story of the [Microsoft Ignite 2026 opening keynote](https://www.youtube.com/watch?v=ZR4v1c4CClc) is that Microsoft is making a big play for the **company brain**.
+The announcement that caught my attention at the [Microsoft Ignite 2026 opening keynote](https://www.youtube.com/watch?v=ZR4v1c4CClc) was Microsoft IQ: one place for everything a company knows, with people and agents working from it. It's a big play from Microsoft.
 
-That's the term I use, not Microsoft's. Microsoft calls it Microsoft IQ, "your enterprise context management system". It's the same idea: one place that holds what a company knows, and that people and agents work from.
+Some people, me included, call this a company brain. Microsoft doesn't use the term, but the idea is the same: one shared layer that knows the business, instead of knowledge scattered across systems and people.
 
-This post is my read of what that means, from my work putting AI into production with clients: what consolidates into the brain, what still needs a custom build, and the two things a new platform doesn't solve on its own.
+These are my takeaways, from my work putting AI into production with clients: what consolidates into this layer, what still needs a custom build, and the two things a new platform doesn't solve on its own.
 
 ## Table of contents
 
@@ -31,14 +31,14 @@ Microsoft IQ brings a company's context together in one platform. In Judson Alth
 
 ![Microsoft IQ as presented at Ignite 2026: Work IQ, Fabric IQ, Foundry IQ, Web IQ and 350+ connectors feed Microsoft IQ, which grounds Copilot and agents, with Agent 365 as the control plane that governs them](../../assets/images/posts/microsoft-ignite-2026-company-brain/microsoft-iq-layers.png)
 
-## Why a Company Brain
+## What This Layer Solves
 
-Before the software question, it's worth being clear about what a company brain is for. The problems it solves are ones I hear from clients, often in words like these:
+Before the software question, it's worth being clear about what this shared layer is for. The problems it solves are ones I hear from clients, often in words like these:
 
-| The pain, in people's words | What the brain does |
+| The pain, in people's words | What it does |
 |---|---|
 | **"Ask three people, you get three answers."** "Which report is right?" | Each business term is agreed once and connected to the systems that hold the facts, so everyone reads the same numbers the same way. Every answer shows where it came from. |
-| **"I answer the same five questions every week."** | People ask the brain first. Experts answer only what's new, because an answer they've approved isn't asked of them again. |
+| **"I answer the same five questions every week."** | People ask it first. Experts answer only what's new, because an answer they've approved isn't asked of them again. |
 | **"Is this the latest version? Who has it?"** | One place to find the evidence, the latest version and the person who knows. |
 | **"We had this exact problem last year."** | Fix a mistake once, and the whole company stops making it. |
 | **Knowledge walks out the door.** | When an expert leaves, their documents, instructions and skills stay. A new hire starts from what the company has already learned. |
@@ -67,6 +67,8 @@ But a lot of basic company organisation operations will consolidate into the bra
 ![Basic operations such as trackers, reports, dashboards and internal questions converge into the company brain; a multi-role claims app with data segregation, approvals, audit trail and SLA rules stays a custom build](../../assets/images/posts/microsoft-ignite-2026-company-brain/converges-into-brain.png)
 
 Our clients are really excited about the Microsoft ecosystem offering this. They'd rather reuse their Microsoft licences than commission a custom build, and that way they benefit from the broader ecosystem.
+
+For clients already on Microsoft, reusing what Microsoft is building makes sense most of the time. At Tecknoworks, that means we have to be mindful not to build things Microsoft will build. We do have our own internal version of what Microsoft is providing, for clients who prefer not to be on Microsoft.
 
 ## Change Management Is Still Most of the Work
 
@@ -98,9 +100,11 @@ Here's where I expect the market to go. Microsoft with Fabric IQ, Databricks and
 
 <p class="callout">The platforms will bring the ontology layer. Extracting your company's ontology from its messy data is still the hard part.</p>
 
+That extraction, and the mapping onto whichever layer a client uses, is where our team helps. We specialise in the main platform-provided ontologies (Microsoft, Databricks and Snowflake), and we also have a vendor-independent ontology.
+
 ## To Close
 
-The company brain is becoming a platform feature, and a lot of the basic operations every company runs will consolidate into it.
+This kind of shared layer is becoming a platform feature, and a lot of the basic operations every company runs will consolidate into it.
 
 What it doesn't change is where the effort goes. Decide which operations are basic enough to live in the brain and which workflows are specific enough to need a custom build. Plan for the change management, because that's still most of the work. And start fixing the data and extracting your ontology early, because whichever layer you map it onto, it has to exist first.
 
