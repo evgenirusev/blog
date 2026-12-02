@@ -121,7 +121,11 @@ We redesigned the process first, then automated what was left. AI now reads each
 
 The client provides operational intelligence on hundreds of mines ([full case study](/case-studies/mining-intelligence-data-extraction/)). Its analysts searched thousands of PDFs by hand for each data point: a figure buried in a table on page 47, then the next document, and the next.
 
+![Before: analysts searched a PDF library, opened document after document, hunted for each figure and typed it into the mine record by hand. Four steps done by people, with pain points flagged: thousands of PDFs, falling behind, source hard to trace](../../assets/images/posts/ai-business-transformation/mining-extraction-before.png)
+
 AI now reads the documents and pre-fills each field with a confidence score and a link to the exact source, so analysts review and accept instead of searching and typing. More than 500 unit-conversion rules keep the numbers consistent.
+
+![After: AI reads the documents, extracts the data points with a confidence score and source page, and validates and standardises units; analysts review and accept, a senior reviewer approves, and the mine record is updated, traced to its source. Two steps done by people](../../assets/images/posts/ai-business-transformation/mining-extraction-after.png)
 
 <video src="/images/posts/ai-business-transformation/mining-extraction.mp4" poster="/images/posts/ai-business-transformation/mining-extraction-poster.jpg" controls muted playsinline preload="none" aria-label="Data extraction demo: documents in, AI pre-fills each field with a confidence score and its source, an analyst reviews and accepts" style="width:100%;height:auto;aspect-ratio:16/9;border-radius:0.5rem;background:#f5f3f8;"></video>
 
@@ -133,7 +137,11 @@ AI now reads the documents and pre-fills each field with a confidence score and 
 
 In the second workflow ([full case study](/case-studies/mining-ai-data-classification/)), before any analysis could start, consultants classified every row of a mine's spreadsheets into a standard taxonomy by hand. The same truck breakdown might be "Mech Engine" in one file and "Avería mecánica del motor" in another. It took days on every engagement.
 
+![Before: consultants opened each site spreadsheet, decoded terms across five languages and classified every row by hand before the analysis could start. Three steps done by people, with pain points flagged: no common format, many languages, days per engagement](../../assets/images/posts/ai-business-transformation/mining-classification-before.png)
+
 Now a consultant uploads a file, maps the columns, and AI classifies everything across languages. Consultants see every suggestion and accept or override it; nothing is final without a human decision.
+
+![After: a consultant uploads the file and maps the columns; AI translates and classifies every row against the taxonomy; the consultant accepts or overrides each suggestion before the data is ready for analysis. Two steps done by people](../../assets/images/posts/ai-business-transformation/mining-classification-after.png)
 
 <video src="/images/posts/ai-business-transformation/mining-classification.mp4" poster="/images/posts/ai-business-transformation/mining-classification-poster.jpg" controls muted playsinline preload="none" aria-label="Data classification demo: upload a file, map the columns, AI classifies every row across languages, a consultant accepts or overrides" style="width:100%;height:auto;aspect-ratio:16/9;border-radius:0.5rem;background:#f5f3f8;"></video>
 
@@ -143,7 +151,13 @@ Now a consultant uploads a file, maps the columns, and AI classifies everything 
 
 **Better decisions · a project in production, kept abstract**
 
-Data sat across many systems, and every business question meant a request to a developer or analyst, then a wait. We brought the data into one model, and people now ask questions in plain English. Every answer shows the query it ran and the sources it used, and only returns data the person is allowed to see. Recurring questions run as a scheduled report.
+Data sat across many systems, and every business question meant a request to a developer or analyst, then a wait.
+
+![Before: business teams asked by email or ticket, waited in the data team's backlog while analysts exported from each system, merged a spreadsheet and sent back a chart, often too late. Four steps done by people, with pain points flagged: days in the queue, numbers disagree, definitions drift](../../assets/images/posts/ai-business-transformation/chat-to-data-before.png)
+
+We brought the data into one model, and people now ask questions in plain English. Every answer shows the query it ran and the sources it used, and only returns data the person is allowed to see. Recurring questions run as a scheduled report.
+
+![After: business teams ask in plain English; an AI agent over one data model maps the question to business terms, writes and runs a read-only query, and answers with a chart, showing the query and source; people decide with the source in front of them. One step done by people](../../assets/images/posts/ai-business-transformation/chat-to-data-after.png)
 
 <video src="/images/posts/ai-business-transformation/chat-to-data.mp4" poster="/images/posts/ai-business-transformation/chat-to-data-poster.jpg" controls muted playsinline preload="none" aria-label="Chat to your data demo: a plain-English question answered with a chart, the query and its sources, then a scheduled report" style="width:100%;height:auto;aspect-ratio:16/9;border-radius:0.5rem;background:#f5f3f8;"></video>
 
@@ -153,7 +167,13 @@ Data sat across many systems, and every business question meant a request to a d
 
 **Growth · live inside Tecknoworks, for our own marketing**
 
-The last one we run ourselves. Market news used to turn into one generic piece for everyone, days or weeks after the news broke. Now AI picks up signals from the news, matches each one to our expertise and to each prospect's profile, and drafts a piece; any numbers in it are computed by code, not written by the model. One of our experts checks the story, and then every matched prospect gets their own version.
+The last one we run ourselves. Market news used to turn into one generic piece for everyone, days or weeks after the news broke.
+
+![Before: news broke, an expert noticed it maybe, wrote one piece for everyone and posted it hoping prospects would read it. Four steps done by people, with pain points flagged: big events only, days to weeks, not about them, no one in mind](../../assets/images/posts/ai-business-transformation/marketing-factory-before.png)
+
+Now AI picks up signals from the news, matches each one to our expertise and to each prospect's profile, and drafts a piece; any numbers in it are computed by code, not written by the model. One of our experts checks the story, and then every matched prospect gets their own version.
+
+![After: news flows into a signal store; AI matches each signal to our expertise and to each prospect, drafts a version per prospect with numbers computed by code; an expert checks and approves once, and each prospect reads their own version. One step done by people](../../assets/images/posts/ai-business-transformation/marketing-factory-after.png)
 
 <video src="/images/posts/ai-business-transformation/marketing-factory.mp4" poster="/images/posts/ai-business-transformation/marketing-factory-poster.jpg" controls muted playsinline preload="none" aria-label="Marketing Factory demo: a market signal matched to prospects, a drafted story checked by an expert, one version per prospect" style="width:100%;height:auto;aspect-ratio:16/9;border-radius:0.5rem;background:#f5f3f8;"></video>
 
